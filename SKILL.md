@@ -1,7 +1,7 @@
 ---
 name: de-legal-mcp-skill
 description: Official Germany (DE) legislation, multi-tier court precedent research, and citation verification skill.
-version: 2.0.0
+version: 2.0.1
 author: JurisAtlas
 license: MIT
 ---
